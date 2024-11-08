@@ -20,3 +20,4 @@ Id | Funcionalidad | Caso de Prueba | Descripción del Caso
 | P017 | Gestión de Miembros | Creación de miembros | Validar que el usuario pueda crear un página nuevo en el sistema |
 | P018 | Gestión de Miembros | Modificación de miembros | Probar que el usuario pueda modificar un miembro creado |
 | P019 | Gestión de Miembros | Eliminación de miembros | Probar que el usuario pueda eliminar un miembro creado | 
+| P020 | Sitio | Ver sitio | Probar que el usuario pueda visitar el sitio desde el dashboard de administrador | 
